@@ -2,7 +2,8 @@
 epithelial transporter/barrier gene expression in ulcerative colitis.
 
 Run:  streamlit run app.py   (from the app/ directory)
-Data: three GEO/iHMP cohorts, processed by scripts/ into ../data/processed & ../results/tables.
+Data: seven public cohorts (six GEO series + iHMP/HMP2), processed by scripts/ into
+../data/processed & ../results/tables (or all files beside app.py in a flat deployment).
 """
 from __future__ import annotations
 import sys
@@ -63,7 +64,7 @@ if page == "Overview":
     st.title("Ulcerative Colitis Multiomics Atlas")
     st.markdown("""
 An integrated atlas linking the **intestinal metabolome** to a curated panel of
-**epithelial transporter / barrier genes** in ulcerative colitis (UC), across three
+**epithelial transporter / barrier genes** in ulcerative colitis (UC), across seven
 independent public cohorts. Use the **transporter filters** in the sidebar to narrow
 every panel to specific proteins and their linked metabolites.
 """)

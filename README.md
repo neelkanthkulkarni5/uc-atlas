@@ -4,10 +4,13 @@ Interactive atlas of epithelial transporter and barrier gene expression in ulcer
 linked to the stool metabolome. Eight genes — DRA (SLC26A3), PAT1 (SLC26A6), MDR1 (ABCB1),
 NHE3 (SLC9A3), CFTR, MUC2, ASBT (SLC10A2), SERT (SLC6A4) — across seven public cohorts.
 
+**Live app:** https://neelkanthkulkarni5-uc-atlas-app-sjcp8j.streamlit.app/
+
 **Run locally**
 ```bash
 pip install -r requirements.txt
-streamlit run app/app.py
+streamlit run app.py        # if app.py sits at the top of the folder
+streamlit run app/app.py    # if it sits in an app/ subfolder
 ```
 
 **Data sources** (all public; this repository contains only processed, derived tables)

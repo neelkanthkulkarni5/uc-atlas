@@ -1,0 +1,646 @@
+<title>Neelkanth Kulkarni</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+/* Layout: single editorial column, sticky section rail on wide screens.
+   Accent is bile-amber (the bile-acid thread running through the work);
+   teal marks the microbial side. Neutrals carry a slight blue bias. */
+:root{
+  --bg:#fbfaf7;
+  --surface:#ffffff;
+  --fg:#17191d;
+  --fg-soft:#4a5058;
+  --fg-faint:#767d86;
+  --rule:#e3e0d9;
+  --accent:#9a6414;
+  --accent-soft:#f2e7d4;
+  --microbe:#1d6b66;
+  --microbe-soft:#dceae8;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#111317;
+    --surface:#191c21;
+    --fg:#eceef1;
+    --fg-soft:#aeb4bd;
+    --fg-faint:#7d848e;
+    --rule:#2a2e35;
+    --accent:#d9a45c;
+    --accent-soft:#2c2318;
+    --microbe:#5ebdb5;
+    --microbe-soft:#17282a;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#111317;
+  --surface:#191c21;
+  --fg:#eceef1;
+  --fg-soft:#aeb4bd;
+  --fg-faint:#7d848e;
+  --rule:#2a2e35;
+  --accent:#d9a45c;
+  --accent-soft:#2c2318;
+  --microbe:#5ebdb5;
+  --microbe-soft:#17282a;
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--fg);
+  font-family:var(--body);
+  font-size:16px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{
+  max-width:860px;
+  margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+section{padding-block:56px;border-top:1px solid var(--rule)}
+section:first-of-type{border-top:0}
+
+h1,h2,h3{font-family:var(--display);font-weight:500;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.1rem,6vw,3.1rem);line-height:1.1;letter-spacing:-.015em}
+h2{font-size:clamp(1.5rem,3.6vw,2rem);line-height:1.2;margin-bottom:8px}
+h3{font-size:1.12rem;line-height:1.35}
+p{margin:0 0 1em}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+.eyebrow{
+  font-family:var(--mono);
+  font-size:.7rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--fg-faint);
+  margin-bottom:18px;
+}
+
+/* ---- hero ---- */
+.hero{
+  margin-top:calc(-1 * env(safe-area-inset-top,0px));
+  padding-top:calc(env(safe-area-inset-top,0px) + 68px);
+  padding-bottom:56px;
+  background:var(--surface);
+  border-bottom:1px solid var(--rule);
+}
+.hero .role{
+  font-family:var(--mono);
+  font-size:.78rem;
+  letter-spacing:.06em;
+  color:var(--fg-faint);
+  margin:14px 0 26px;
+}
+.thesis{
+  font-family:var(--display);
+  font-size:clamp(1.25rem,3.2vw,1.65rem);
+  line-height:1.4;
+  color:var(--fg);
+  max-width:34ch;
+  margin:0 0 22px;
+}
+.thesis em{font-style:italic;color:var(--accent)}
+.lede{max-width:62ch;color:var(--fg-soft);margin-bottom:26px}
+.meta{
+  display:flex;flex-wrap:wrap;gap:10px 22px;
+  font-family:var(--mono);font-size:.78rem;color:var(--fg-faint);
+}
+.meta a{color:var(--fg-soft)}
+.profiles{
+  display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;
+}
+.profiles a{
+  font-family:var(--mono);font-size:.76rem;
+  text-decoration:none;color:var(--fg-soft);
+  border:1px solid var(--rule);border-radius:2px;
+  padding:6px 12px;background:var(--bg);
+}
+.profiles a:hover{border-color:var(--accent);color:var(--accent)}
+
+.heroGrid{display:grid;grid-template-columns:1fr 190px;gap:34px;align-items:start}
+.heroText{min-width:0}
+.portrait{margin:0}
+.portrait img{
+  display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;
+  border-radius:3px;border:1px solid var(--rule);max-width:100%;
+}
+@media (max-width:680px){
+  .heroGrid{grid-template-columns:1fr}
+  .portrait{order:-1;width:140px}
+}
+
+figure.plate{margin:30px 0 0}
+figure.plate img{
+  display:block;width:100%;max-width:100%;height:auto;
+  border-radius:3px;border:1px solid var(--rule);background:#000;
+}
+figure.plate figcaption{
+  margin-top:12px;font-size:.85rem;color:var(--fg-soft);line-height:1.55;max-width:62ch;
+}
+.pubgroup{margin-top:28px}
+.pubgroup h3{
+  font-family:var(--body);font-size:.8rem;font-weight:600;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--fg-faint);
+  padding-bottom:8px;border-bottom:1px solid var(--rule);margin-bottom:4px;
+}
+ol.pubs{list-style:none;margin:0;padding:0;counter-reset:pub}
+ol.pubs li{
+  display:grid;grid-template-columns:28px 1fr;gap:12px;
+  padding:15px 0;border-bottom:1px solid var(--rule);
+}
+ol.pubs li:last-child{border-bottom:0}
+ol.pubs li::before{
+  counter-increment:pub;content:counter(pub);
+  font-family:var(--mono);font-size:.74rem;color:var(--fg-faint);
+  padding-top:3px;font-variant-numeric:tabular-nums;
+}
+.pub-t{font-size:.95rem;line-height:1.45;margin-bottom:4px}
+.pub-a{font-size:.85rem;color:var(--fg-soft);line-height:1.5}
+.pub-a b{color:var(--fg);font-weight:600}
+.pub-j{font-size:.82rem;color:var(--fg-faint);font-family:var(--mono);margin-top:4px;display:block}
+.pub-j em{font-style:normal;color:var(--fg-soft)}
+figure.plate .chan{font-family:var(--mono);font-size:.74rem;color:var(--fg-faint);display:block;margin-top:5px}
+
+/* ---- system diagram ---- */
+.axis{
+  display:flex;flex-wrap:wrap;align-items:stretch;gap:10px;
+  margin:34px 0 0;
+}
+.axis .node{
+  flex:1 1 150px;min-width:0;
+  background:var(--bg);
+  border:1px solid var(--rule);
+  border-radius:3px;
+  padding:14px 15px;
+}
+.axis .node .k{
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--accent);display:block;margin-bottom:6px;
+}
+.axis .node .v{font-size:.88rem;color:var(--fg-soft);line-height:1.45}
+.axis .arrow{
+  align-self:center;color:var(--fg-faint);font-family:var(--mono);font-size:1rem;
+}
+@media (max-width:620px){.axis .arrow{display:none}}
+
+/* ---- threads ---- */
+.threads{display:grid;gap:2px;background:var(--rule);border:1px solid var(--rule);border-radius:3px;overflow:hidden;margin-top:30px}
+.thread{background:var(--surface);padding:22px 20px}
+.thread .n{
+  font-family:var(--mono);font-size:.7rem;color:var(--fg-faint);
+  letter-spacing:.1em;display:block;margin-bottom:9px;
+}
+.thread h3{margin-bottom:7px}
+.thread p{font-size:.92rem;color:var(--fg-soft);margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-family:var(--mono);font-size:.68rem;
+  padding:3px 8px;border-radius:2px;
+  background:var(--accent-soft);color:var(--accent);
+}
+.tag.m{background:var(--microbe-soft);color:var(--microbe)}
+
+/* ---- findings ---- */
+.find{
+  display:grid;grid-template-columns:1fr;gap:6px;
+  padding:22px 0;border-bottom:1px solid var(--rule);
+}
+.find:last-of-type{border-bottom:0}
+.find .src{
+  font-family:var(--mono);font-size:.7rem;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--fg-faint);
+}
+.find .src .status{color:var(--accent)}
+.find h3{font-family:var(--display);font-size:1.16rem}
+.find p{font-size:.94rem;color:var(--fg-soft);margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.stat{
+  font-family:var(--mono);font-size:.74rem;
+  font-variant-numeric:tabular-nums;
+  border:1px solid var(--rule);border-radius:2px;
+  padding:4px 9px;color:var(--fg-soft);background:var(--surface);
+}
+.stat b{color:var(--fg);font-weight:500}
+
+/* ---- methods ---- */
+.methods{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px;margin-top:26px}
+.methods h3{font-size:.95rem;font-family:var(--body);font-weight:600;margin-bottom:10px}
+.methods ul{margin:0;padding-left:18px;color:var(--fg-soft);font-size:.9rem}
+.methods li{margin-bottom:4px}
+
+/* ---- timeline ---- */
+.tl{margin-top:26px;border-left:1px solid var(--rule);padding-left:22px;display:grid;gap:22px}
+.tl .row{position:relative}
+.tl .row::before{
+  content:"";position:absolute;left:-26px;top:9px;
+  width:7px;height:7px;border-radius:50%;background:var(--accent);
+}
+.tl .yr{font-family:var(--mono);font-size:.74rem;color:var(--fg-faint);letter-spacing:.05em}
+.tl .what{font-weight:600;font-size:.97rem;margin-top:2px}
+.tl .where{color:var(--fg-soft);font-size:.9rem}
+
+/* ---- contact ---- */
+.contact{background:var(--surface);border-radius:3px;border:1px solid var(--rule);padding:26px 22px;margin-top:24px}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px}
+.mail code{
+  font-family:var(--mono);font-size:.92rem;color:var(--fg);
+  background:var(--bg);border:1px solid var(--rule);border-radius:2px;padding:7px 11px;
+  user-select:all;
+}
+.mail button{
+  font-family:var(--body);font-size:.82rem;font-weight:500;cursor:pointer;
+  background:var(--accent);color:#fff;border:0;border-radius:2px;padding:8px 14px;
+}
+:root[data-theme="dark"] .mail button,
+:root:not([data-theme="light"]) .mail button{color:#17191d}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .mail button{color:#fff}}
+
+footer{padding-block:34px;border-top:1px solid var(--rule);color:var(--fg-faint);font-size:.8rem;font-family:var(--mono)}
+.note{font-size:.84rem;color:var(--fg-faint);margin-top:18px;max-width:62ch}
+@media (prefers-reduced-motion:no-preference){
+  .mail button{transition:opacity .15s ease}
+  .mail button:hover{opacity:.85}
+}
+</style>
+
+<header class="hero">
+  <div class="wrap">
+   <div class="heroGrid">
+    <div class="heroText">
+    <h1>Neelkanth Kulkarni</h1>
+    <div class="role">PhD · Postdoctoral Research Fellow · Division of Gastroenterology &amp; Hepatology, University of Illinois Chicago</div>
+
+    <p class="thesis">What does the gut lose <em>first</em> when a single transporter goes missing?</p>
+
+    <p class="lede">I study the intestinal epithelium as a two-way system. Transporters and barrier proteins shape which microbes the gut can host; those microbes and their metabolites, in turn, set how much transporter the epithelium makes. My work follows that loop from gene regulation in cells, through knockout mice sampled across age, to multi-cohort human data — looking for the step that fails before inflammation appears.</p>
+
+    <div class="meta">
+      <span>Chicago, IL</span>
+      <span>Transporter biology · Gut microbiome · Metabolomics</span>
+    </div>
+
+    <div class="profiles">
+      <a href="https://www.researchgate.net/profile/Neelkant-Kulkarni-2">ResearchGate</a>
+      <a href="https://orcid.org/0000-0002-3233-7244">ORCID 0000-0002-3233-7244</a>
+      <a href="https://scholar.google.com/citations?hl=en&amp;user=BXgB6WoAAAAJ">Google Scholar</a>
+    </div>
+    </div>
+
+    <figure class="portrait">
+      <img src="portrait.jpg" alt="Neelkanth Kulkarni in the laboratory" width="750" height="1000">
+    </figure>
+   </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The system</div>
+    <h2>One loop, measured at four scales</h2>
+    <p class="lede">Each scale answers a question the one before it cannot. The same transporters appear at every level.</p>
+
+    <div class="axis">
+      <div class="node">
+        <span class="k">Gene</span>
+        <span class="v">How transcription factors and histone marks set transporter expression</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="node">
+        <span class="k">Epithelium</span>
+        <span class="v">Barrier, mucus and Paneth-cell output when a transporter is lost</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="node">
+        <span class="k">Microbiota</span>
+        <span class="v">Which taxa bloom or disappear, and how early</span>
+      </div>
+      <div class="arrow">→</div>
+      <div class="node">
+        <span class="k">Metabolome</span>
+        <span class="v">Bile acids and short-chain fatty acids feeding back on the transporter</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Research</div>
+    <h2>Three threads</h2>
+
+    <div class="threads">
+      <article class="thread">
+        <span class="n">01</span>
+        <h3>How transporter genes are controlled</h3>
+        <p>Promoter-level and epigenetic regulation of the transporters that fail in IBD — which factors bind, which histone marks matter, and what happens to expression when they are disturbed.</p>
+        <div class="tags">
+          <span class="tag">NHE3 / SLC9A3</span><span class="tag">SLC26A3 / DRA</span>
+          <span class="tag">SLC26A6 / PAT1</span><span class="tag">MDR1 / ABCB1</span>
+          <span class="tag">HNF1B</span><span class="tag">Histone acetylation</span>
+        </div>
+      </article>
+
+      <article class="thread">
+        <span class="n">02</span>
+        <h3>What the microbiome does when a transporter is gone</h3>
+        <p>Knockout mice sampled as whole cohorts at separate ages, so that the order of events is visible rather than inferred. Cohousing tests whether the resulting community is transmissible.</p>
+        <div class="tags">
+          <span class="tag m">16S rRNA</span><span class="tag m">mdr1a&#8315;&#047;&#8315;</span>
+          <span class="tag m">Cross-age design</span><span class="tag m">DSS colitis</span>
+          <span class="tag m">Cohousing</span><span class="tag m">Enteric infection</span>
+        </div>
+      </article>
+
+      <article class="thread">
+        <span class="n">03</span>
+        <h3>Finding the step before inflammation</h3>
+        <p>Antimicrobial output, bile-acid handling and the mucus layer are measurable long before cytokines move. If there is a window where an intervention could still work, it is there.</p>
+        <div class="tags">
+          <span class="tag">Paneth cells</span><span class="tag">Antimicrobial peptides</span>
+          <span class="tag">Bile-acid signalling</span><span class="tag">Mucus &amp; tight junctions</span>
+          <span class="tag">LC-MS/MS</span>
+        </div>
+      </article>
+    </div>
+
+    <figure class="plate">
+      <img src="zo1-section.jpg" alt="Confocal micrograph of mouse intestinal mucosa showing crypts with nuclei in blue and junctional and brush-border staining in green and red." width="1300" height="975">
+      <figcaption>
+        The epithelium at the resolution the questions are asked. Crypts and surface epithelium in mouse intestine, with the junctional band running unbroken along the apical face — the structure that fails quietly, before any cytokine moves.
+        <span class="chan">Immunofluorescence · confocal · nuclei in blue</span>
+      </figcaption>
+    </figure>
+
+    <figure class="plate">
+      <img src="zo1-villin-distal-colon.jpg" alt="Four-panel confocal micrograph of mouse distal colon: nuclei in blue, villin in green, ZO-1 in red, and the merged channels." width="1500" height="963">
+      <figcaption>
+        Where the barrier is read out. Mouse distal colon, immunofluorescence, imaged by confocal microscopy — ZO-1 drawing a continuous line along the apical junctions of the surface epithelium.
+        <span class="chan">Nuclei (blue) · Villin (green) · ZO-1 (red) · merge</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Selected work</div>
+    <h2>Findings</h2>
+    <p class="lede">Published work, and one reanalysis built entirely from public cohorts.</p>
+
+    <article class="find">
+      <div class="src">Gastroenterology · 2024 · co-author</div>
+      <h3>Losing a single anion exchanger is enough to disturb the microbiota</h3>
+      <p>SLC26A6 loss links directly to microbial dysbiosis, compromised barrier integrity and inflammation — evidence that transporter loss is a cause of community change, not only a consequence of it.</p>
+      <div class="stats">
+        <span class="stat">Anbazhagan et&nbsp;al., <b>Gastroenterology</b> 167(4):704–717</span>
+      </div>
+    </article>
+
+    <article class="find">
+      <div class="src">Int. J. Mol. Sci. · 2026 · co-author</div>
+      <h3>Histone acetylation sets intestinal NHE3 expression</h3>
+      <p>An epigenetic mechanism controlling the sodium–hydrogen exchanger whose loss drives diarrhoea in inflammatory bowel disease — transporter expression written at the level of chromatin rather than transcription factors alone.</p>
+      <div class="stats">
+        <span class="stat">Kumar et&nbsp;al., <b>IJMS</b> 27:8096</span>
+      </div>
+    </article>
+
+    <article class="find">
+      <div class="src">Public-data reanalysis · manuscript in preparation</div>
+      <h3>In ulcerative colitis, transporter loss is most pronounced in inflamed mucosa</h3>
+      <p>Seven public cohorts reanalysed under one pipeline. Epithelial transporters fall together in inflamed mucosa — MDR1, SERT, CFTR, ASBT and DRA are lower in all six biopsy cohorts, robust to dropping any one — while uninflamed mucosa from the same patients largely resembles control tissue. In isolated colonocytes the MDR1, ASBT and SERT losses persist, so they are intrinsic to the epithelium rather than diluted by infiltrating immune cells. Pairing colonic transcriptomes with stool metabolomes in the same 90 people, no transporter–metabolite link survived correction; within UC, MDR1 tracked lithocholate, a bile acid that activates its upstream regulator — a hypothesis to test, not yet a result.</p>
+      <div class="stats">
+        <span class="stat"><b>7</b> public cohorts</span>
+        <span class="stat">MDR1 pooled g = <b>−3.0</b>, q &lt; 0.001</span>
+        <span class="stat"><b>6/6</b> cohorts concordant</span>
+        <span class="stat"><b>90</b> participants, colon + stool</span>
+      </div>
+      <p style="font-size:.84rem;color:var(--fg-faint);margin-top:10px">Built on GEO and iHMP/HMP2 data. Eight transporters, a numbered and reproducible pipeline with leave-one-cohort-out and site-adjusted sensitivity analyses, and a browsable analysis application. <a href="https://neelkanthkulkarni5-uc-atlas-app-sjcp8j.streamlit.app/" target="_blank" rel="noopener">Open the interactive atlas →</a></p>
+    </article>
+
+    <article class="find">
+      <div class="src">Ongoing · cross-age microbiome atlas</div>
+      <h3>A map of what the microbiome does when P-glycoprotein is missing</h3>
+      <p>Whole cohorts of mdr1a-knockout and wild-type mice profiled by 16S at 6, 8 and 15 weeks of age, with a cohousing arm, so that the order in which things change can be read off directly rather than inferred from a single timepoint. I built the analysis end to end: diversity and ordination, consensus differential abundance across four methods, phylogenetic distance, random-forest classification, and leave-one-out and bootstrap tests to separate the robust signals from the fragile ones.</p>
+      <div class="stats">
+        <span class="stat">3 ages · <b>36</b> mice</span>
+        <span class="stat">Cohousing arm</span>
+        <span class="stat">Robustness-tested pipeline</span>
+      </div>
+      <p style="font-size:.84rem;color:var(--fg-faint);margin-top:10px">Results are being written up; happy to discuss them directly.</p>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Publications</div>
+    <h2>Peer-reviewed papers</h2>
+    <p class="lede">Eight papers across two fields. Full list on <a href="https://scholar.google.com/citations?hl=en&amp;user=BXgB6WoAAAAJ">Google Scholar</a> and <a href="https://orcid.org/0000-0002-3233-7244">ORCID</a>.</p>
+
+    <div class="pubgroup">
+      <h3>Intestinal physiology and the microbiome</h3>
+      <ol class="pubs">
+        <li>
+          <div>
+            <div class="pub-t">A novel epigenetic mechanism of intestinal NHE3 gene regulation by histone acetylation</div>
+            <div class="pub-a">Kumar A, Jayawardena D, Priyamvada S, Patel M, Coffing H, <b>Kulkarni N</b>, Anwar M, Anbazhagan AN, Malhotra P, Gill RK, et al.</div>
+            <span class="pub-j"><em>International Journal of Molecular Sciences</em> · 2026 · 27:8096 · <a href="https://doi.org/10.3390/ijms27188096">doi</a></span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="pub-t">A direct link implicating loss of SLC26A6 to gut microbial dysbiosis, compromised barrier integrity, and inflammation</div>
+            <div class="pub-a">Anbazhagan AN, et al. (incl. <b>Kulkarni N</b>)</div>
+            <span class="pub-j"><em>Gastroenterology</em> · 2024 · 167(4):704–717</span>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="pubgroup">
+      <h3>Enzymology and lignocellulose bioprocessing</h3>
+      <ol class="pubs">
+        <li>
+          <div>
+            <div class="pub-t">Purification, biochemical characterization and facile immobilization of laccase from <i>Sphingobacterium</i> sp. KSN-11, and its application in the transformation of diclofenac</div>
+            <div class="pub-a"><b>Kulkarni SN</b>, Shankar K, Jayalakshmi SK, Sreeramulu K</div>
+            <span class="pub-j"><em>Applied Biochemistry and Biotechnology</em> · 2020 · 192:831–844</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="pub-t">Optimization of conditions for the production of lignocellulolytic enzymes by <i>Sphingobacterium</i> sp. KSN-11 utilizing agro-wastes under submerged conditions</div>
+            <div class="pub-a"><b>Kulkarni SN</b>, Shankar K, Jayalakshmi SK, Sreeramulu K</div>
+            <span class="pub-j"><em>Preparative Biochemistry and Biotechnology</em> · 2019 · <a href="https://doi.org/10.1080/10826068.2019.1643735">doi</a></span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="pub-t">Saccharification of pre-treated husks of corn, peanut and coffee cherry by lignocellulolytic enzymes secreted by <i>Sphingobacterium</i> sp. KSN for the production of bioethanol</div>
+            <div class="pub-a">Shankar K, <b>Kulkarni NS</b>, Jayalakshmi SK, Sreeramulu K</div>
+            <span class="pub-j"><em>Biomass and Bioenergy</em> · 2019 · 127:105298</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="pub-t">Co-production of xylitol and ethanol by fermentation of lignocellulosic hydrolysates of banana and water hyacinth leaves by individual yeast strains</div>
+            <div class="pub-a">Shankar K, <b>Kulkarni NS</b>, Jayalakshmi SK, Sreeramulu K</div>
+            <span class="pub-j"><em>Industrial Crops and Products</em> · 2020</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="pub-t">Comparative assessment of solvents and lignocellulolytic enzymes for extraction of polyphenols from lignocellulosic agro-residues: identification and antioxidant properties</div>
+            <div class="pub-a">Shankar K, <b>Kulkarni NS</b>, Jayalakshmi SK, Sreeramulu K</div>
+            <span class="pub-j"><em>Preparative Biochemistry and Biotechnology</em> · 50(7):1–8</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <div class="pub-t">Enhanced production and <i>in-situ</i> selective removal of butanol from mixtures of polyphenols, acetone and ethanol produced during fermentation of lignocellulosic pineapple leaf waste</div>
+            <div class="pub-a">Sajjanshetty R, <b>Kulkarni NS</b>, Shankar K, Sreeramulu K</div>
+            <span class="pub-j"><em>Industrial Crops and Products</em> · 173:114147</span>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Methods</div>
+    <h2>What I can run myself</h2>
+    <div class="methods">
+      <div>
+        <h3>Bench</h3>
+        <ul>
+          <li>Intestinal organoids, cell culture, transfection</li>
+          <li>Protein purification, western blot</li>
+          <li>Confocal microscopy</li>
+          <li>Mouse breeding and colony maintenance</li>
+          <li>Anaerobic and aerobic microbiology</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Analytical chemistry</h3>
+        <ul>
+          <li>LC-MS/MS, LC-HRMS, GC-MS</li>
+          <li>HPLC, GC, FPLC</li>
+          <li>Fluorimetry, FTIR, cyclic voltammetry</li>
+          <li>Targeted metabolite quantification</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Computational</h3>
+        <ul>
+          <li>16S analysis: alpha/beta diversity, PERMANOVA, UniFrac</li>
+          <li>Differential abundance: CLR models, ANCOM, ALDEx2-style consensus</li>
+          <li>Random forests, leave-one-out and bootstrap robustness testing</li>
+          <li>Transcriptome reanalysis and multi-cohort meta-analysis</li>
+          <li>Python, R, Streamlit analysis applications</li>
+          <li>AI-assisted analysis and interpretation — and testing where it can be trusted</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">The analysis applications behind the mouse atlas and the ulcerative colitis work were built end to end — loaders, statistics, figures and manuscript tables generated from one reproducible pipeline.</p>
+    <p class="note">I use AI models heavily in that work, and I treat their output as a hypothesis rather than a result. In practice that means checking reimplementations against established R and Python packages, re-running conclusions under leave-one-out and bootstrap resampling, and deciding which statistical test applies before seeing a p-value. The interesting question for biology is not whether these tools are fast, but where they are reliable — and that has to be measured, case by case.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Journey</div>
+    <h2>How I got here</h2>
+    <div class="tl">
+      <div class="row">
+        <div class="yr">2012 – 2014</div>
+        <div class="what">M.Sc. Biochemistry</div>
+        <div class="where">Gulbarga University, India</div>
+      </div>
+      <div class="row">
+        <div class="yr">2014 – 2017</div>
+        <div class="what">Research Assistant, Department of Biochemistry</div>
+        <div class="where">Gulbarga University, India. Enzyme purification and characterisation — the work that became the doctoral project.</div>
+      </div>
+      <div class="row">
+        <div class="yr">2017 – 2021</div>
+        <div class="what">Ph.D. Biochemistry — enzymology and bioprocessing</div>
+        <div class="where">Gulbarga University. Laccases and lignocellulolytic enzymes; purification, immobilisation and the transformation of pharmaceutical pollutants. Five first-author papers. EMBL conference fellowship, Germany, 2020.</div>
+      </div>
+      <div class="row">
+        <div class="yr">2021 – 2022</div>
+        <div class="what">Analyst, pesticide residue and food quality laboratory (NABL accredited)</div>
+        <div class="where">UAS Raichur, India. Trace quantification under accreditation — where the mass-spectrometry discipline comes from.</div>
+      </div>
+      <div class="row">
+        <div class="yr">2022 – present</div>
+        <div class="what">Postdoctoral Research Fellow</div>
+        <div class="where">University of Illinois Chicago. Intestinal transporters in IBD, and the microbiome and metabolome around them.</div>
+      </div>
+    </div>
+    <div style="margin-top:30px;padding-top:22px;border-top:1px solid var(--rule)">
+      <h3 style="font-family:var(--body);font-size:.95rem;font-weight:600;margin-bottom:10px">Recognition</h3>
+      <ul style="margin:0;padding-left:18px;color:var(--fg-soft);font-size:.9rem">
+        <li>Distinction Poster Award, Digestive Disease Week 2024</li>
+        <li>Selected oral presentation, Digestive Disease Week 2024</li>
+        <li>EMBL conference fellowship, Germany, 2020</li>
+      </ul>
+    </div>
+
+    <p class="note">Enzymes, then analytical chemistry, then the intestine. Each step added a way of measuring the same thing: what a catalyst or a transporter does to the chemistry around it.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2>Get in touch</h2>
+    <div class="contact">
+      <p style="margin-bottom:0;color:var(--fg-soft)">Glad to hear from anyone working where transporter biology meets the microbiome and its metabolites — particularly on host–microbe metabolite exchange, bile-acid signalling, or multi-omics integration in intestinal disease.</p>
+      <div class="mail">
+        <code id="addr">neelkanthkulkarni96@gmail.com</code>
+        <button type="button" id="copy">Copy address</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Neelkanth Kulkarni</div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById("copy"),addr=document.getElementById("addr");
+  if(!btn||!addr)return;
+  btn.addEventListener("click",function(){
+    var text=addr.textContent.trim(),done=function(){
+      var old=btn.textContent;btn.textContent="Copied";
+      setTimeout(function(){btn.textContent=old},1600);
+    };
+    try{
+      navigator.clipboard.writeText(text).then(done,function(){select()});
+    }catch(e){select()}
+    function select(){
+      var r=document.createRange();r.selectNodeContents(addr);
+      var s=window.getSelection();s.removeAllRanges();s.addRange(r);
+      btn.textContent="Press ⌘C";
+      setTimeout(function(){btn.textContent="Copy address"},2200);
+    }
+  });
+})();
+</script>
