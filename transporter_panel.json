@@ -1,0 +1,167 @@
+{
+  "panel": [
+    {
+      "filter": "DRA",
+      "symbol": "SLC26A3",
+      "entrez": 1811,
+      "aliases": [
+        "DRA",
+        "CLD",
+        "DOWN REGULATED IN ADENOMA"
+      ],
+      "axis": "electrolyte",
+      "metabolite_link": [
+        "short_chain_fatty_acids",
+        "bicarbonate"
+      ]
+    },
+    {
+      "filter": "PAT1",
+      "symbol": "SLC26A6",
+      "entrez": 65010,
+      "aliases": [
+        "PAT1",
+        "CFEX"
+      ],
+      "axis": "electrolyte",
+      "metabolite_link": [
+        "oxalate",
+        "bicarbonate"
+      ]
+    },
+    {
+      "filter": "MDR1",
+      "symbol": "ABCB1",
+      "entrez": 5243,
+      "aliases": [
+        "MDR1",
+        "PGY1",
+        "P-GP",
+        "ABC20"
+      ],
+      "axis": "barrier_efflux",
+      "metabolite_link": [
+        "secondary_bile_acids",
+        "primary_bile_acids"
+      ]
+    },
+    {
+      "filter": "NHE3",
+      "symbol": "SLC9A3",
+      "entrez": 6550,
+      "aliases": [
+        "NHE3"
+      ],
+      "axis": "electrolyte",
+      "metabolite_link": [
+        "short_chain_fatty_acids"
+      ]
+    },
+    {
+      "filter": "CFTR",
+      "symbol": "CFTR",
+      "entrez": 1080,
+      "aliases": [
+        "ABCC7",
+        "CF"
+      ],
+      "axis": "electrolyte",
+      "metabolite_link": [
+        "bicarbonate",
+        "chloride"
+      ]
+    },
+    {
+      "filter": "MUC2",
+      "symbol": "MUC2",
+      "entrez": 4583,
+      "aliases": [
+        "SMUC"
+      ],
+      "axis": "mucus_barrier",
+      "metabolite_link": [
+        "short_chain_fatty_acids",
+        "threonine",
+        "mucin_glycans"
+      ]
+    },
+    {
+      "filter": "ASBT",
+      "symbol": "SLC10A2",
+      "entrez": 6555,
+      "aliases": [
+        "ASBT",
+        "IBAT",
+        "NTCP2"
+      ],
+      "axis": "bile_acid",
+      "metabolite_link": [
+        "primary_bile_acids",
+        "secondary_bile_acids"
+      ]
+    },
+    {
+      "filter": "SERT",
+      "symbol": "SLC6A4",
+      "entrez": 6532,
+      "aliases": [
+        "SERT",
+        "5-HTT",
+        "HTT",
+        "SERT1"
+      ],
+      "axis": "serotonin",
+      "metabolite_link": [
+        "serotonin",
+        "tryptophan",
+        "indoles",
+        "5-HIAA"
+      ]
+    }
+  ],
+  "pathway_metabolite_keywords": {
+    "short_chain_fatty_acids": [
+      "butyrate",
+      "propionate",
+      "acetate",
+      "valerate",
+      "hexanoate",
+      "caproate"
+    ],
+    "primary_bile_acids": [
+      "cholate",
+      "chenodeoxycholate",
+      "glycocholate",
+      "taurocholate",
+      "glycochenodeoxycholate",
+      "taurochenodeoxycholate"
+    ],
+    "secondary_bile_acids": [
+      "deoxycholate",
+      "lithocholate",
+      "ursodeoxycholate",
+      "glycodeoxycholate",
+      "glycolithocholate",
+      "taurodeoxycholate"
+    ],
+    "tryptophan": [
+      "tryptophan",
+      "kynurenine",
+      "indole",
+      "indole-3",
+      "indoleacetate",
+      "indolepropionate",
+      "indolelactate"
+    ],
+    "serotonin": [
+      "serotonin",
+      "5-hydroxytryptamine",
+      "5-hydroxyindoleacetate",
+      "5-hiaa"
+    ],
+    "oxalate": [
+      "oxalate",
+      "oxalic"
+    ]
+  }
+}

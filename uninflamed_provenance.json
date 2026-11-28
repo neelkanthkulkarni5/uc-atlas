@@ -1,0 +1,117 @@
+{
+  "GPL570_annot": {
+    "path": "data/raw/GPL570.annot.gz",
+    "md5": "be9fdbdb62e45257f2d3177a32f9a518",
+    "bytes": 8471521
+  },
+  "GSE38713_matrix": {
+    "path": "data/raw/GSE38713_series_matrix.txt.gz",
+    "md5": "c4aee3a32d9b9aed54c1fe6ee3a34b6d",
+    "bytes": 12860130
+  },
+  "GSE9452_matrix": {
+    "path": "data/raw/GSE9452_series_matrix.txt.gz",
+    "md5": "abebee2e9703f2b22f08cca08a673cfc",
+    "bytes": 2325114
+  },
+  "GSE13367_matrix": {
+    "path": "data/raw/GSE13367_series_matrix.txt.gz",
+    "md5": "99c9b42ea857c7f91e703907563e8217",
+    "bytes": 16889208
+  },
+  "GPL1708_annot": {
+    "path": "data/raw/GPL1708.annot.gz",
+    "md5": "de1feea8dcafdcac084b5c7d4c39ea52",
+    "bytes": 7816047
+  },
+  "GSE11223_matrix": {
+    "path": "data/raw/GSE11223_series_matrix.txt.gz",
+    "md5": "faf12fac3c8d3d5cbb29713d626589fe",
+    "bytes": 26287524
+  },
+  "counts": {
+    "GSE11223": {
+      "control": 63,
+      "UC_quiescent": 0,
+      "UC_uninflamed": 61,
+      "UC_inflamed": 62
+    },
+    "GSE13367_biopsy": {
+      "control": 10,
+      "UC_quiescent": 9,
+      "UC_uninflamed": 0,
+      "UC_inflamed": 8
+    },
+    "GSE13367_colonocytes": {
+      "control": 10,
+      "UC_quiescent": 9,
+      "UC_uninflamed": 0,
+      "UC_inflamed": 8
+    },
+    "GSE38713": {
+      "control": 13,
+      "UC_quiescent": 8,
+      "UC_uninflamed": 7,
+      "UC_inflamed": 15
+    },
+    "GSE9452": {
+      "control": 5,
+      "UC_quiescent": 0,
+      "UC_uninflamed": 13,
+      "UC_inflamed": 8
+    }
+  },
+  "panel_probes": {
+    "GSE38713": {
+      "SLC26A3": 2,
+      "SLC26A6": 1,
+      "ABCB1": 2,
+      "SLC9A3": 1,
+      "CFTR": 6,
+      "MUC2": 1,
+      "SLC10A2": 1,
+      "SLC6A4": 3
+    },
+    "GSE9452": {
+      "SLC26A3": 2,
+      "SLC26A6": 1,
+      "ABCB1": 2,
+      "SLC9A3": 1,
+      "CFTR": 6,
+      "MUC2": 1,
+      "SLC10A2": 1,
+      "SLC6A4": 3
+    },
+    "GSE13367": {
+      "SLC26A3": 2,
+      "SLC26A6": 1,
+      "ABCB1": 2,
+      "SLC9A3": 1,
+      "CFTR": 6,
+      "MUC2": 1,
+      "SLC10A2": 1,
+      "SLC6A4": 3
+    },
+    "GSE11223": {
+      "SLC26A3": 1,
+      "SLC26A6": 2,
+      "ABCB1": 1,
+      "SLC9A3": 1,
+      "CFTR": 2,
+      "MUC2": 3,
+      "SLC10A2": 1,
+      "SLC6A4": 2
+    }
+  },
+  "group_definitions": {
+    "control": "non-IBD / non-inflammatory control mucosa",
+    "UC_uninflamed": "uninflamed (non-involved) mucosa from UC patients",
+    "UC_inflamed": "inflamed (involved) mucosa, active UC",
+    "UC_quiescent": "mucosa from UC patients in remission"
+  },
+  "notes": [
+    "GSE38713/GSE9452: GEO provides no patient key; samples treated as independent.",
+    "GSE13367: 'UC non-inflamed' is quiescent UC per the authors -> UC_quiescent; collagen colitis excluded.",
+    "GSE11223: VALUE = log2(test/reference), common universal reference; terminal ileum and inflamed non-UC biopsies excluded."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "GPL13158_annot": {
+    "path": "data/raw/GPL13158.annot.gz",
+    "md5": "997f90772e468605344ef6d4ccde1aa7",
+    "bytes": 8313277
+  },
+  "GSE87466_matrix": {
+    "path": "data/raw/GSE87466_series_matrix.txt.gz",
+    "md5": "891a28e7a27e6bcfda415292335a28b9",
+    "bytes": 16168815
+  },
+  "counts": {
+    "samples": 108,
+    "panel_probes": {
+      "SLC26A3": 2,
+      "SLC26A6": 2,
+      "ABCB1": 2,
+      "SLC9A3": 1,
+      "CFTR": 6,
+      "MUC2": 1,
+      "SLC10A2": 1,
+      "SLC6A4": 3
+    }
+  }
+}

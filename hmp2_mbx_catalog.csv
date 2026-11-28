@@ -1,0 +1,35 @@
+Metabolite,HMDB (*Representative ID),Method,m/z,RT,cv,pathways,linked_filters
+taurolithocholate,HMDB00722,C18-neg,482.295,9.65,0.014963438,secondary_bile_acids,ASBT;MDR1
+deoxycholate,HMDB00626,C18-neg,391.2857,10.32,0.015982545,secondary_bile_acids,ASBT;MDR1
+glycodeoxycholate,HMDB00631,C18-neg,448.3074,9.08,0.017564641,secondary_bile_acids,ASBT;MDR1
+p-hydroxyphenylacetate,HMDB00020,C18-neg,151.039,1.29,0.017897292,aromatic_microbial,
+tryptophan,HMDB00929,HILIC-pos,205.0976,6.45,0.018410431,tryptophan,SERT
+lithocholate,HMDB00761,C18-neg,375.2905,11.98,0.018583315,secondary_bile_acids,ASBT;MDR1
+glycochenodeoxycholate,HMDB00637,C18-neg,448.307,8.84,0.01930499,primary_bile_acids,ASBT;MDR1
+taurochenodeoxycholate,HMDB00951,C18-neg,498.2899,8.12,0.020500688,primary_bile_acids,ASBT;MDR1
+taurocholate,HMDB00036,C18-neg,514.2845,7.18,0.020577833,primary_bile_acids,ASBT;MDR1
+glycocholate,HMDB00138,C18-neg,464.3021,7.74,0.020988457,primary_bile_acids,ASBT;MDR1
+taurohyodeoxycholate/tauroursodeoxycholate,HMDB00874*,C18-neg,498.29,7.06,0.022425484,secondary_bile_acids,ASBT;MDR1
+chenodeoxycholate,HMDB00518,C18-neg,391.2855,10.12,0.022652797,primary_bile_acids,ASBT;MDR1
+taurodeoxycholate,HMDB00896,C18-neg,498.29,8.39,0.022760322,secondary_bile_acids,ASBT;MDR1
+tauro-alpha-muricholate/tauro-beta-muricholate,HMDB00932*,C18-neg,514.2844,6.15,0.023191657,primary_bile_acids,ASBT;MDR1
+hyodeoxycholate/ursodeoxycholate,HMDB00733*,C18-neg,391.2855,8.85,0.023854592,secondary_bile_acids,ASBT;MDR1
+cholate,HMDB00619,C18-neg,407.2804,8.73,0.026841388,primary_bile_acids,ASBT;MDR1
+ketodeoxycholate,HMDB00391,C18-neg,405.2648,7.97,0.02786767,secondary_bile_acids,ASBT;MDR1
+glycolithocholate,HMDB00698,C18-neg,432.3119,10.45,0.029194015,secondary_bile_acids,ASBT;MDR1
+glycoursodeoxycholate,HMDB00708,C18-neg,448.3071,7.69,0.03135902,secondary_bile_acids,ASBT;MDR1
+indoleacetate,HMDB00197,C18-neg,174.0552,3.81,0.031381142,tryptophan,SERT
+alpha-muricholate,HMDB00506,C18-neg,407.2804,7.74,0.032195325,primary_bile_acids,ASBT;MDR1
+imidazole propionate,HMDB02271,HILIC-pos,141.0662,7.42,0.03428502,aromatic_microbial,
+2-aminobutyrate,HMDB00452,HILIC-neg,102.0561,2.9,0.034887153,branched_chain,
+2-hydroxy-3-methylbutyrate,HMDB00407,HILIC-neg,117.0558,3.47,0.0386227,branched_chain,
+phenylacetate,HMDB00209,HILIC-neg,135.0453,3.73,0.040706758,aromatic_microbial,
+caproate,HMDB00535,C18-neg,115.0752,5.79,0.046835889,short_chain_fatty_acids,DRA;MUC2;NHE3
+valerate/isovalerate,HMDB00892*,HILIC-neg,101.0608,3.56,0.054349133,short_chain_fatty_acids,DRA;MUC2;NHE3
+butyrate,HMDB00039,HILIC-neg,87.0451,3.67,0.056046015,short_chain_fatty_acids,DRA;MUC2;NHE3
+5-hydroxytryptophan,HMDB00472,HILIC-pos,221.0925,6.53,0.060606211,tryptophan,SERT
+propionate,HMDB00237,HILIC-neg,73.0295,3.79,0.063305402,short_chain_fatty_acids,DRA;MUC2;NHE3
+serotonin,HMDB00259,HILIC-pos,177.1025,6.45,0.080414267,serotonin,SERT
+indole-3-propionate,HMDB02302,HILIC-neg,188.0718,4.36,0.082137562,tryptophan,SERT
+alpha-ketoisovalerate,HMDB00019,HILIC-neg,115.0401,3.29,0.0862321,branched_chain,
+oxalate,HMDB02329,HILIC-neg,88.988,7.4,0.121601243,oxalate,PAT1

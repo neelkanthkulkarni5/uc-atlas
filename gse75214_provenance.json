@@ -1,0 +1,25 @@
+{
+  "GPL6244_annot": {
+    "path": "data/raw/GPL6244.annot.gz",
+    "md5": "616035283a01808f8eb4ebdbad9e29e4",
+    "bytes": 7193437
+  },
+  "GSE75214_matrix": {
+    "path": "data/raw/GSE75214_series_matrix.txt.gz",
+    "md5": "d2ddec40c65be94419ab305318e0b942",
+    "bytes": 34902052
+  },
+  "counts": {
+    "samples": 194,
+    "panel_probes": {
+      "SLC26A3": 1,
+      "SLC26A6": 1,
+      "ABCB1": 1,
+      "SLC9A3": 1,
+      "CFTR": 1,
+      "MUC2": 1,
+      "SLC10A2": 1,
+      "SLC6A4": 1
+    }
+  }
+}

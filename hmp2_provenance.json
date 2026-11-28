@@ -1,0 +1,59 @@
+{
+  "hmp2_metadata": {
+    "path": "data/raw/hmp2_metadata_2018-08-20.csv",
+    "md5": "465421f86e6eb104c9f98675ab209a35",
+    "bytes": 9074342
+  },
+  "host_tx_counts": {
+    "path": "data/raw/host_tx_counts.tsv.gz",
+    "md5": "e88960aef7c588dfb050d918530a9e18",
+    "bytes": 11016783
+  },
+  "metabolomics": {
+    "path": "data/raw/iHMP_metabolomics.csv.gz",
+    "md5": "744335becb4ccdd983573cfb10ae976c",
+    "bytes": 77328145
+  },
+  "counts": {
+    "htx_metadata_records": 252,
+    "htx_excluded": 3,
+    "htx_panel_samples": 249,
+    "htx_by_diagnosis": {
+      "CD": 125,
+      "UC": 73,
+      "nonIBD": 51
+    },
+    "htx_by_site_class": {
+      "colon": 156,
+      "ileum": 92,
+      "unknown": 1
+    },
+    "colonic_biopsies": 156,
+    "colonic_participants_by_diagnosis": {
+      "CD": 43,
+      "UC": 25,
+      "nonIBD": 22
+    },
+    "mbx_panel_specimens": 546,
+    "mbx_specimens_by_diagnosis": {
+      "CD": 265,
+      "UC": 146,
+      "nonIBD": 135
+    },
+    "mbx_participants_by_diagnosis": {
+      "CD": 50,
+      "UC": 30,
+      "nonIBD": 26
+    },
+    "paired_subjects": 90,
+    "paired_by_diagnosis": {
+      "CD": 43,
+      "UC": 25,
+      "nonIBD": 22
+    },
+    "paired_subjects_time_matched": 79,
+    "time_match_window_weeks": 4,
+    "panel_metabolites": 34
+  },
+  "normalisation": "host_tx: log2(CPM + 1), CPM = counts / total counts across all genes x 1e6; metabolomics: abundances as deposited, log10(x + 1) at analysis"
+}
