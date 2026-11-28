@@ -5,10 +5,16 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-ROOT = Path(__file__).resolve().parents[2]
-PROC = ROOT / "data" / "processed"
-TABLES = ROOT / "results" / "tables"
-META = ROOT / "data" / "metadata"
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1] if len(HERE.parents) > 1 else HERE
+if (ROOT / "data" / "processed").is_dir():
+    # project / structured bundle layout: app/src/load.py, data/..., results/...
+    PROC = ROOT / "data" / "processed"
+    TABLES = ROOT / "results" / "tables"
+    META = ROOT / "data" / "metadata"
+else:
+    # flat layout: every file beside app.py (e.g. a repository built by web upload)
+    ROOT = PROC = TABLES = META = HERE
 
 
 @st.cache_data

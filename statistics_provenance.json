@@ -1,0 +1,9 @@
+{
+  "seed": 20260702,
+  "generated": "04_statistics.py",
+  "n_paired_subjects": 90,
+  "n_uc_paired": 25,
+  "n_paired_time_matched": 79,
+  "hmp2_units": "participant-level medians; host transcriptomics restricted to colonic biopsies",
+  "fdr": "Benjamini-Hochberg"
+}

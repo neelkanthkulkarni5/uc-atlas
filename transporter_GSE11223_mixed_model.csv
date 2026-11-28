@@ -1,0 +1,33 @@
+gene,filter,model,contrast,estimate_log2FC,ci_low,ci_high,p,n_samples,n_patients,converged,q
+SLC26A3,DRA,"mixed (location-adjusted, 1|patient)",UC_uninflamed vs control,-0.00982,-0.08508,0.06545,0.7982293846685049,186,89,True,0.9709652350958219
+SLC26A3,DRA,"mixed (location-adjusted, 1|patient)",UC_inflamed vs control,-0.03541,-0.10983,0.03901,0.3510175979931355,186,89,True,0.3510175979931355
+SLC26A3,DRA,"mixed (location-adjusted, 1|patient)",UC_inflamed vs UC_uninflamed,-0.02559,-0.09567,0.04448,0.474058352977917,186,89,True,0.632077803970556
+SLC26A3,DRA,paired Wilcoxon (same patient),UC_inflamed vs UC_uninflamed,0.05896,,,0.4921875,20,10,True,0.65625
+SLC26A6,PAT1,"mixed (location-adjusted, 1|patient)",UC_uninflamed vs control,-0.0175,-0.04354,0.00854,0.18775573269942503,186,89,True,0.9709652350958219
+SLC26A6,PAT1,"mixed (location-adjusted, 1|patient)",UC_inflamed vs control,-0.02373,-0.04976,0.00229,0.07384629374254223,186,89,True,0.0984617249900563
+SLC26A6,PAT1,"mixed (location-adjusted, 1|patient)",UC_inflamed vs UC_uninflamed,-0.00623,-0.03242,0.01996,0.6408912314586521,186,89,True,0.732447121667031
+SLC26A6,PAT1,paired Wilcoxon (same patient),UC_inflamed vs UC_uninflamed,0.0356,,,0.921875,20,10,True,1.0
+ABCB1,MDR1,"mixed (location-adjusted, 1|patient)",UC_uninflamed vs control,0.02212,-0.08277,0.127,0.6794212573694919,186,89,True,0.9709652350958219
+ABCB1,MDR1,"mixed (location-adjusted, 1|patient)",UC_inflamed vs control,-0.14543,-0.24897,-0.04189,0.005908258028521853,186,89,True,0.01575535474272494
+ABCB1,MDR1,"mixed (location-adjusted, 1|patient)",UC_inflamed vs UC_uninflamed,-0.16754,-0.26399,-0.0711,0.0006620794897894151,186,89,True,0.0026483179591576603
+ABCB1,MDR1,paired Wilcoxon (same patient),UC_inflamed vs UC_uninflamed,-0.12356,,,0.275390625,20,10,True,0.440625
+SLC9A3,NHE3,"mixed (location-adjusted, 1|patient)",UC_uninflamed vs control,0.04371,-0.04627,0.13369,0.3410264107469515,182,86,True,0.9709652350958219
+SLC9A3,NHE3,"mixed (location-adjusted, 1|patient)",UC_inflamed vs control,0.05701,-0.03239,0.14641,0.2113254095320508,182,86,True,0.24151475375091522
+SLC9A3,NHE3,"mixed (location-adjusted, 1|patient)",UC_inflamed vs UC_uninflamed,0.0133,-0.07377,0.10038,0.7646169312238105,182,86,True,0.7646169312238105
+SLC9A3,NHE3,paired Wilcoxon (same patient),UC_inflamed vs UC_uninflamed,-0.40347,,,0.037109375,20,10,True,0.1953125
+CFTR,CFTR,"mixed (location-adjusted, 1|patient)",UC_uninflamed vs control,-0.00956,-0.03662,0.0175,0.4887466771608717,186,89,True,0.9709652350958219
+CFTR,CFTR,"mixed (location-adjusted, 1|patient)",UC_inflamed vs control,-0.02496,-0.0518,0.00188,0.06831403733153785,186,89,True,0.0984617249900563
+CFTR,CFTR,"mixed (location-adjusted, 1|patient)",UC_inflamed vs UC_uninflamed,-0.0154,-0.04088,0.01007,0.23600362995591273,186,89,True,0.37760580792946036
+CFTR,CFTR,paired Wilcoxon (same patient),UC_inflamed vs UC_uninflamed,0.00146,,,1.0,20,10,True,1.0
+MUC2,MUC2,"mixed (location-adjusted, 1|patient)",UC_uninflamed vs control,-0.01161,-0.05286,0.02964,0.581165875696372,186,89,True,0.9709652350958219
+MUC2,MUC2,"mixed (location-adjusted, 1|patient)",UC_inflamed vs control,0.09756,0.0568,0.13833,2.725509414115648e-06,186,89,True,2.1804075312925184e-05
+MUC2,MUC2,"mixed (location-adjusted, 1|patient)",UC_inflamed vs UC_uninflamed,0.10917,0.0695,0.14885,6.931623774230468e-08,186,89,True,5.545299019384374e-07
+MUC2,MUC2,paired Wilcoxon (same patient),UC_inflamed vs UC_uninflamed,0.08974,,,0.130859375,20,10,True,0.26171875
+SLC10A2,ASBT,"mixed (location-adjusted, 1|patient)",UC_uninflamed vs control,0.00097,-0.05138,0.05332,0.9709652350958219,186,89,True,0.9709652350958219
+SLC10A2,ASBT,"mixed (location-adjusted, 1|patient)",UC_inflamed vs control,-0.07518,-0.12683,-0.02352,0.004342203793292095,186,89,True,0.01575535474272494
+SLC10A2,ASBT,"mixed (location-adjusted, 1|patient)",UC_inflamed vs UC_uninflamed,-0.07615,-0.12411,-0.02818,0.0018603308770761507,186,89,True,0.004960882338869735
+SLC10A2,ASBT,paired Wilcoxon (same patient),UC_inflamed vs UC_uninflamed,-0.11728,,,0.083984375,20,10,True,0.22395833333333334
+SLC6A4,SERT,"mixed (location-adjusted, 1|patient)",UC_uninflamed vs control,-0.00277,-0.04472,0.03918,0.8970396647389953,186,89,True,0.9709652350958219
+SLC6A4,SERT,"mixed (location-adjusted, 1|patient)",UC_inflamed vs control,-0.04891,-0.09044,-0.00738,0.02097919054632607,186,89,True,0.04195838109265214
+SLC6A4,SERT,"mixed (location-adjusted, 1|patient)",UC_inflamed vs UC_uninflamed,-0.04614,-0.08644,-0.00584,0.02484124141447181,186,89,True,0.04968248282894362
+SLC6A4,SERT,paired Wilcoxon (same patient),UC_inflamed vs UC_uninflamed,-0.10567,,,0.048828125,20,10,True,0.1953125

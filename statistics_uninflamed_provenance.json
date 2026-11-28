@@ -1,0 +1,39 @@
+{
+  "seed": 20260702,
+  "generated": "09_statistics_uninflamed.py",
+  "effect_size": "Hedges g (bias-corrected)",
+  "meta": "DerSimonian-Laird random effects",
+  "fdr": "Benjamini-Hochberg",
+  "cohorts_in_meta": [
+    "GSE11223",
+    "GSE13367_biopsy",
+    "GSE38713",
+    "GSE75214",
+    "GSE87466",
+    "GSE9452"
+  ],
+  "gse11223_patients_with_both_sites": 10,
+  "n_samples_by_cohort_group": {
+    "GSE11223|UC_inflamed": 38,
+    "GSE11223|UC_uninflamed": 34,
+    "GSE11223|control": 27,
+    "GSE13367_biopsy|UC_inflamed": 8,
+    "GSE13367_biopsy|UC_quiescent": 9,
+    "GSE13367_biopsy|control": 10,
+    "GSE13367_colonocytes|UC_inflamed": 8,
+    "GSE13367_colonocytes|UC_quiescent": 9,
+    "GSE13367_colonocytes|control": 10,
+    "GSE38713|UC_inflamed": 15,
+    "GSE38713|UC_quiescent": 8,
+    "GSE38713|UC_uninflamed": 7,
+    "GSE38713|control": 13,
+    "GSE75214|UC_inflamed": 74,
+    "GSE75214|UC_quiescent": 23,
+    "GSE75214|control": 11,
+    "GSE87466|UC_inflamed": 87,
+    "GSE87466|control": 21,
+    "GSE9452|UC_inflamed": 8,
+    "GSE9452|UC_uninflamed": 13,
+    "GSE9452|control": 5
+  }
+}
